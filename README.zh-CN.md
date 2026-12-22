@@ -4,7 +4,7 @@
 
 **零依赖的 stdio MCP Server 健康体检、延迟测速、JSON Schema 校验、Token 开销估算与工具投毒（Tool-Poisoning）审计工具。**
 
-[English](README.md) · **简体中文** · [浏览器端 Schema 体检台](https://dengking-ai.github.io/mcp-doctor/?lang=zh)
+[English](README.md) · **简体中文** · [浏览器端 Schema 体检台](https://dengking-lab.github.io/mcp-doctor/?lang=zh)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
@@ -21,7 +21,7 @@ MCP Server 上线前最常踩的坑：握手超时、stdout 混入日志、必�
 ## 快速开始
 
 ```bash
-git clone https://github.com/dengking-ai/mcp-doctor.git
+git clone https://github.com/dengking-lab/mcp-doctor.git
 cd mcp-doctor
 
 # 实测体检任意 stdio MCP Server
@@ -44,8 +44,8 @@ python3 -m unittest discover -s tests -v
 ```
 
 所属零依赖 **Agent 可靠性三件套**：
-- [oss-radar](https://github.com/dengking-ai/oss-radar) — 过滤刷星假热榜、从真实 Issue 挖掘机会
-- [skill-guard](https://github.com/dengking-ai/skill-guard) — 审计与转换 `SKILL.md` / `AGENTS.md` / `.mdc`
-- [mcp-doctor](https://github.com/dengking-ai/mcp-doctor) — MCP Server 健康体检、测速与工具投毒检测
+- [oss-radar](https://github.com/dengking-lab/oss-radar) — 过滤刷星假热榜、从真实 Issue 挖掘机会
+- [skill-guard](https://github.com/dengking-lab/skill-guard) — 审计与转换 `SKILL.md` / `AGENTS.md` / `.mdc`
+- [mcp-doctor](https://github.com/dengking-lab/mcp-doctor) — MCP Server 健康体检、测速与工具投毒检测
 
 协议：[MIT](LICENSE)

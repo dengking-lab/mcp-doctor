@@ -4,7 +4,7 @@
 
 **Zero-dependency health checker, latency profiler, JSON Schema linter, token-budget estimator, and tool-poisoning auditor for stdio MCP servers.**
 
-**English** · [简体中文](README.zh-CN.md) · [Browser Schema Inspector (Zero Upload)](https://dengking-ai.github.io/mcp-doctor/)
+**English** · [简体中文](README.zh-CN.md) · [Browser Schema Inspector (Zero Upload)](https://dengking-lab.github.io/mcp-doctor/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
@@ -31,7 +31,7 @@ MCP servers fail in subtle ways before production: broken JSON-RPC handshakes, s
 ## Quick Start
 
 ```bash
-git clone https://github.com/dengking-ai/mcp-doctor.git
+git clone https://github.com/dengking-lab/mcp-doctor.git
 cd mcp-doctor
 
 # Probe any live stdio MCP server
@@ -54,9 +54,9 @@ python3 -m unittest discover -s tests -v
 ```
 
 Part of the zero-dependency **Agent Reliability Stack**:
-- [oss-radar](https://github.com/dengking-ai/oss-radar) — Discover real trending repos & mine issue gaps
-- [skill-guard](https://github.com/dengking-ai/skill-guard) — Audit & convert `SKILL.md` / `AGENTS.md` / `.mdc`
-- [mcp-doctor](https://github.com/dengking-ai/mcp-doctor) — Probe, benchmark & lint MCP servers
+- [oss-radar](https://github.com/dengking-lab/oss-radar) — Discover real trending repos & mine issue gaps
+- [skill-guard](https://github.com/dengking-lab/skill-guard) — Audit & convert `SKILL.md` / `AGENTS.md` / `.mdc`
+- [mcp-doctor](https://github.com/dengking-lab/mcp-doctor) — Probe, benchmark & lint MCP servers
 
 ## License
 
